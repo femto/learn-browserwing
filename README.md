@@ -17,6 +17,13 @@
 
 <p align="center"><a href="https://browserwing.com">browserwing.com</a></p>
 
+## Tutorial
+
+Chinese step-by-step tutorial modeled after learn-claude-code:
+
+- `README-zh.md`
+- `docs/zh/`
+
 
 https://github.com/user-attachments/assets/e5377892-4b88-433a-8620-43b38a2fb28f
 
